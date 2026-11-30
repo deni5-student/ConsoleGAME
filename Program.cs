@@ -7,25 +7,33 @@ void PlayRockPaperScissors()
 {
     string[] choices = { "rock", "paper", "scissors" };
     Random random = new Random();
+    int playerScore = 0;   // 1. Opret point til spiller
+    int computerScore = 0; // 2. Opret point til computer
 
     while (true)
     {
         Console.Clear();
-        Console.WriteLine("=== Rock, Paper, Scissors ===");
+        Console.WriteLine("=== Rock, Paper, Scissors (First to 3) ===");
+        Console.WriteLine($"Score: You {playerScore} - Computer {computerScore}\n"); // 3. Vis stillingen
+
         Console.WriteLine("Choose rock, paper, or scissors (or type 'exit' to quit):");
-        string userChoice = Console.ReadLine()?.ToLower() ?? "";
+        string userChoice = Console.ReadLine()?.ToLower().Trim() ?? "";
+
         if (userChoice == "exit")
         {
             break;
         }
+
         if (!Array.Exists(choices, choice => choice == userChoice))
         {
             Console.WriteLine("Invalid choice! Please try again.");
             Console.ReadKey();
             continue;
         }
+
         string computerChoice = choices[random.Next(choices.Length)];
         Console.WriteLine($"Computer chose: {computerChoice}");
+
         if (userChoice == computerChoice)
         {
             Console.WriteLine("It's a tie!");
@@ -34,13 +42,31 @@ void PlayRockPaperScissors()
                  (userChoice == "paper" && computerChoice == "rock") ||
                  (userChoice == "scissors" && computerChoice == "paper"))
         {
-            Console.WriteLine("You win!");
+            Console.WriteLine("You win this round!");
+            playerScore++; // Giv spilleren 1 point
         }
         else
         {
-            Console.WriteLine("You lose!");
+            Console.WriteLine("Computer wins this round!");
+            computerScore++; // Giv computeren 1 point
         }
-        Console.WriteLine("\nPress any key to play again...");
+
+        // 4. Tjek om nogen har nået 3 point
+        if (playerScore == 3)
+        {
+            Console.WriteLine($"\nCongratulations! You won the match {playerScore} - {computerScore}!");
+            Console.ReadKey();
+            break;
+        }
+
+        if (computerScore == 3)
+        {
+            Console.WriteLine($"\nGame Over! Computer won the match {computerScore} - {playerScore}!");
+            Console.ReadKey();
+            break;
+        }
+
+        Console.WriteLine("\nPress any key for next round...");
         Console.ReadKey();
     }
 }
