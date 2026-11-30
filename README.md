@@ -38,3 +38,23 @@ Projektet er udviklet som et **Scrum for One**-forløb over 3 iterationer med fo
    git clone https://github.com
    ```
 2. Åbn `ConsoleGAME.csproj` i Visual Studio (eller kør `dotnet run` i terminalen).
+
+
+# Scrum for One – GitHub Opskrift
+
+## Opsætning (Før start)
+- [ ] Opret Repository (med `README.md` + `VisualStudio` `.gitignore`)
+- [ ] Opret Issues med User Story + Acceptkriterier (`- [ ] ...`)
+- [ ] Opret Project-tavle, tilføj Issues, og opret Iterationer uden breaks
+- [ ] Klon ned i arbejdsmappe og opret projekt (`dotnet new console`)
+
+## Arbejds-loop (Per User Story)
+- [ ] Træk kort til **Work In Progress** og tryk **Create a branch** på Issuet
+- [ ] Hent branchen lokalt (`git fetch` -> `git checkout <branch>`)
+- [ ] Kod og test grundigt med `F5` (inkl. forkerte brugerinputs)
+- [ ] Commit og push (`git add .` -> `git commit -m "US-XX: ..."` -> `git push`)
+- [ ] **Self-Review i Pull Request:** Tjek *Files changed* mod acceptkriterier, edge cases og læsbarhed, før du trykker **Merge**
+- [ ] Opdater `main` lokalt (`git checkout main` -> `git pull`)
+
+## Sprint Afslutning (Efter hver Iteration)
+- [ ] **Retrospective (3 min):** Notér 1 ting der gik godt, 1 ting der drillede, og 1 ting du forbedrer i næste sprint
