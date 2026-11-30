@@ -87,11 +87,20 @@ Projektet er udviklet som et **Scrum for One**-forløb over 3 iterationer med fo
 Refleksion & Logbog – 30. november 2026
 
 Proces og læringskurve med GitHub & Scrum
-I dag har jeg arbejdet med at sætte et helt projekt op fra bunden med fokus på Scrum for One i GitHub. I starten sprang jeg ud i det uden at kende GitHub Projects i dybden, efter kun at have prøvet det en enkelt gang før. Det betød, at jeg brugte en del tid på at opsætte og formulere opgaverne rigtigt, og jeg endte med at måtte slette både mine projekter og repositories og starte forfra flere gange.
+
+I dag har jeg arbejdet med at sætte et helt projekt op fra bunden med fokus på Scrum for One i GitHub.
+I starten sprang jeg ud i det uden at kende GitHub Projects i dybden, efter kun at have prøvet det en enkelt gang før. Det betød, at jeg brugte en del tid på at opsætte og formulere opgaverne rigtigt, og jeg endte med at måtte slette både mine projekter og repositories og starte forfra flere gange.
+
 Udfordringen var især, at navne, skabeloner og issues ikke passede ordentligt sammen fra start, hvilket gjorde, at tingene blev rodet sammen på en uoverskuelig måde. Det lærte mig vigtigheden af at oprette tingene i den rigtige rækkefølge og holde strukturen helt enkel.
+
 Resultat og udbytte:
+
 Selvom opstarten krævede et par forsøg, har forløbet givet mig en solid forståelse af hele værktøjskæden. Jeg kan nu selvstændigt:
+
 • Oprette et repository, skrive gennemarbejdede issues (User Stories med acceptkriterier) og opbygge et GitHub Project.
+
 • Koble delene sammen til en samlet arbejdsproces, der understøtter Scrum og iterationer.
+
 • Styre og prioritere mine opgaver visuelt på et Kanban Board.
+
 • Arbejde struktureret med versionering ved at oprette feature-branches direkte fra mine issues, committe løbende, oprette Pull Requests og tilføje kommentarer og reviews undervejs.
