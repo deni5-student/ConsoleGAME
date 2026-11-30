@@ -84,7 +84,7 @@ Projektet er udviklet som et **Scrum for One**-forløb over 3 iterationer med fo
 
 
 
-Refleksion & Logbog – 30. november 2026
+## Refleksion & Logbog – 30. november 2026
 
 Proces og læringskurve med GitHub & Scrum
 
