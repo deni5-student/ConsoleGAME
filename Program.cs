@@ -1,7 +1,35 @@
 ﻿using System;
 using System.Collections.Generic;
 
-PlayRockPaperScissors();
+while (true)
+{
+    Console.Clear();
+    Console.WriteLine("=== CONSOLE GAME MENU ===");
+    Console.WriteLine("1. Play Hangman");
+    Console.WriteLine("2. Play Rock, Paper, Scissors");
+    Console.WriteLine("0. Exit");
+    Console.Write("\nChoose an option: ");
+
+    string menuChoice = Console.ReadLine()?.Trim() ?? "";
+
+    switch (menuChoice)
+    {
+        case "1":
+            PlayHangman();
+            break;
+        case "2":
+            PlayRockPaperScissors();
+            break;
+        case "0":
+            Console.WriteLine("\nThanks for playing! Goodbye.");
+            return;
+        default:
+            Console.WriteLine("\nInvalid choice! Please press 1, 2, or 0.");
+            Console.ReadKey();
+            break;
+    }
+}
+
 
 void PlayRockPaperScissors()
 {
